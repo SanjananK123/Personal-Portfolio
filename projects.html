@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Sanjanan Krishnakumar</title>
+    <meta name="description" content="Projects by Sanjanan Krishnakumar - Business Analysis Work and MVP Products.">
+    <link rel="stylesheet" href="css/styles.css">
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header class="site-header">
+        <div class="container">
+            <a href="index.html" class="logo">SK</a>
+            
+            <button class="menu-toggle" aria-label="Toggle navigation">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="projects.html" class="active">Projects</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container">
+        
+        <div class="page-header reveal">
+            <div class="section-divider"></div>
+            <span class="section-label">Portfolio</span>
+            <h1>My Work</h1>
+            <p>A showcase of my journey in bridging business strategy with technical delivery, featuring professional analysis projects and self-built minimal viable products.</p>
+        </div>
+
+        <!-- Filter Tabs -->
+        <div class="filter-tabs reveal delay-150">
+            <button class="filter-tab active" data-filter="all">All</button>
+            <button class="filter-tab" data-filter="ba">BA Work</button>
+            <button class="filter-tab" data-filter="products">Products</button>
+        </div>
+
+        <div class="projects-container">
+            <!-- Section A: Business Analysis Work -->
+            <section class="projects-section reveal delay-300">
+                <div class="section-divider"></div>
+                <h2>Business Analysis Work</h2>
+                
+                <!-- Project 1 -->
+                <article class="project-card" data-category="ba">
+                    <div class="project-header">
+                        <h3>Enterprise Warehouse Management Suite</h3>
+                    </div>
+                    <div class="project-tools">
+                        <i class="fas fa-tools"></i> Tools: Jira, Confluence, Miro, Figma, Draw.io
+                    </div>
+                    <p>
+                        Led requirements gathering for a large-scale warehouse management system. Owned functional requirements for the mobile application component, defined complex cross-application integration requirements, and authored user stories that served as the single source of truth for cross-functional teams. Collaborated with UI/UX and QA, and conducted stakeholder demos to secure buy-in.
+                    </p>
+                    <div class="project-tags">
+                        <span class="skill-chip">Mobile Workflows</span>
+                        <span class="skill-chip">Integration Requirements</span>
+                        <span class="skill-chip">User Stories</span>
+                        <span class="skill-chip">Stakeholder Demos</span>
+                        <span class="skill-chip">QA Collaboration</span>
+                    </div>
+                </article>
+
+                <!-- Project 2 -->
+                <article class="project-card" data-category="ba">
+                    <div class="project-header">
+                        <h3>Smart Quotation Tool</h3>
+                    </div>
+                    <div class="project-tools">
+                        <i class="fas fa-tools"></i> Tools: Jira, Confluence, Miro, Figma, Visily, Draw.io, Postman
+                    </div>
+                    <p>
+                        Spearheaded the BA lifecycle for an AI-powered quotation tool, leading client elicitation sessions and translating high-level visions into technical requirements. Managed the product backlog, defined requirements for AI-driven components, and served as the bridge between the client, dev, and QA teams. Contributed to successful delivery through to production release.
+                    </p>
+                    <div class="project-tags">
+                        <span class="skill-chip">AI Requirements</span>
+                        <span class="skill-chip">Backlog Management</span>
+                        <span class="skill-chip">API Communication</span>
+                        <span class="skill-chip">Product Delivery</span>
+                        <span class="skill-chip">Client Liaison</span>
+                    </div>
+                </article>
+            </section>
+
+            <!-- Section B: Products I've Built -->
+            <section class="projects-section reveal delay-450">
+                <div class="section-divider"></div>
+                <h2>Products I've Built</h2>
+                
+                <!-- Product 1 -->
+                <article class="project-card product-card" data-category="products">
+                    <div class="project-header">
+                        <h3>Spendify — Personal Finance Tracker</h3>
+                        <span class="badge-mvp">MVP</span>
+                    </div>
+                    <p>
+                        A system to track personal finances. This project exemplifies closing the loop between business analysis thinking and product building—from deeply understanding a user problem regarding financial tracking to designing and shipping a functional solution.
+                    </p>
+                    <p class="placeholder-note">More details coming soon...</p>
+                </article>
+            </section>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="social-links">
+                <a href="https://www.linkedin.com/in/sanjanan-krishnakumar/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+            </div>
+            <div class="copyright">
+                &copy; <span id="year"></span> Sanjanan Krishnakumar
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>

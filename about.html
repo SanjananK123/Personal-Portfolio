@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | Sanjanan Krishnakumar</title>
+    <meta name="description" content="About Sanjanan Krishnakumar - Business Analyst & MVP Builder.">
+    <link rel="stylesheet" href="css/styles.css">
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Header & Navigation -->
+    <header class="site-header">
+        <div class="container">
+            <a href="index.html" class="logo">SK</a>
+
+            <button class="menu-toggle" aria-label="Toggle navigation">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html" class="active">About</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container">
+        <section class="reveal">
+            <div class="page-header">
+                <div class="section-divider"></div>
+                <span class="section-label">Introduction</span>
+                <h1>About Me</h1>
+                <p>
+                    I am a Business Analyst with a passion for transforming complex business needs into elegant,
+                    functional digital products. Throughout my experience, including my internship, I've honed my
+                    ability to foster cross-functional collaboration and ensure alignment between stakeholders and
+                    technical teams.
+                </p>
+                <p>
+                    Now, I am expanding my skill set by building MVPs (Minimum Viable Products). This hands-on approach
+                    allows me to close the loop between strategic requirement gathering and actual execution, ensuring
+                    the solutions I design are both visionary and technically viable.
+                </p>
+            </div>
+
+            <div class="about-grid">
+                <!-- Left Column -->
+                <div>
+                    <div class="about-section reveal">
+                        <h3>Education</h3>
+                        <p><strong>BSc Business Information Systems</strong><br>
+                            University of Westminster</p>
+                    </div>
+
+                    <div class="about-section reveal">
+                        <h3>How I Work</h3>
+                        <ul class="about-list">
+                            <li><strong>Requirement Gathering:</strong> Eliciting and distilling complex needs into
+                                clear, actionable user stories.</li>
+                            <li><strong>Stakeholder Communication:</strong> Bridging the gap between non-technical
+                                stakeholders and development teams.</li>
+                            <li><strong>Agile Delivery:</strong> Navigating iterative development to ensure continuous
+                                value delivery.</li>
+                            <li><strong>Bridging Business & Tech:</strong> Aligning product strategy with robust
+                                technical implementation.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Right Column -->
+                <div>
+                    <div class="about-section reveal">
+                        <h3>Tools & Skills</h3>
+                        <div class="skills-columns">
+                            <div>
+                                <p
+                                    style="font-weight: 500; color: var(--color-text-main); margin-bottom: var(--spacing-xs);">
+                                    BA Tools</p>
+                                <div class="skills-strip">
+                                    <span class="skill-chip">Jira</span>
+                                    <span class="skill-chip">Confluence</span>
+                                    <span class="skill-chip">Miro</span>
+                                    <span class="skill-chip">Figma</span>
+                                    <span class="skill-chip">Draw.io</span>
+                                    <span class="skill-chip">Postman</span>
+                                    <span class="skill-chip">Visily</span>
+                                </div>
+                            </div>
+                            <div>
+                                <p
+                                    style="font-weight: 500; color: var(--color-text-main); margin-bottom: var(--spacing-xs);">
+                                    Technical Skills</p>
+                                <div class="skills-strip">
+                                    <span class="skill-chip">SQL</span>
+                                    <span class="skill-chip">Python (Beginner)</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="social-links">
+                <a href="https://www.linkedin.com/in/sanjanan-krishnakumar/" target="_blank" rel="noopener noreferrer"
+                    aria-label="LinkedIn">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+            </div>
+            <div class="copyright">
+                &copy; <span id="year"></span> Sanjanan Krishnakumar
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+
+</html>

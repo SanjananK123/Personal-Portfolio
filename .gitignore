@@ -1,0 +1,21 @@
+# IDEs
+.vscode/
+.idea/
+.gemini/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Vercel
+.vercel/
+
+# Artifacts/Temporary
+antigravity/
+brain/
+scratch/
+implementation_plan.md
+task.md
+walkthrough.md
+*.jpg
+!assets/profile.jpg

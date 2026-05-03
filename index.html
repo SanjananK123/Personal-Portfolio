@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sanjanan Krishnakumar | Business Analyst & MVP Builder</title>
+    <meta name="description"
+        content="Portfolio of Sanjanan Krishnakumar - Business Analyst & MVP Builder bridging business goals and technical delivery.">
+    <link rel="stylesheet" href="css/styles.css">
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Header & Navigation -->
+    <header class="site-header">
+        <div class="container">
+            <a href="index.html" class="logo">SK</a>
+
+            <button class="menu-toggle" aria-label="Toggle navigation">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section class="hero container">
+            <div class="hero-bg"></div>
+
+            <div class="hero-content">
+                <div class="vertical-rule"></div>
+
+                <span class="section-label fade-in-up delay-0">Business Analyst & MVP Builder</span>
+                <h1 class="fade-in-up delay-0">Sanjanan Krishnakumar</h1>
+
+                <p class="tagline fade-in-up delay-150">
+                    BA intern who bridges business goals and technical delivery, now building MVPs to <span
+                        class="tagline-highlight">close the loop between strategy and execution</span>.
+                </p>
+
+                <div class="btn-group fade-in-up delay-300">
+                    <a href="projects.html" class="btn btn-primary">See My Projects</a>
+                    <a href="about.html" class="btn btn-secondary">About Me</a>
+                </div>
+
+                <div class="skills-strip fade-in-up delay-450">
+                    <span class="skill-chip">Jira</span>
+                    <span class="skill-chip">Confluence</span>
+                    <span class="skill-chip">Figma</span>
+                    <span class="skill-chip">Miro</span>
+                    <span class="skill-chip">Draw.io</span>
+                    <span class="skill-chip">Postman</span>
+                    <span class="skill-chip">SQL</span>
+                    <span class="skill-chip">Python</span>
+                </div>
+            </div>
+
+            <div class="profile-img-wrapper">
+                <div class="profile-img-container">
+                    <img src="assets/profile.jpg" alt="Sanjanan Krishnakumar">
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="social-links">
+                <a href="https://www.linkedin.com/in/sanjanan-krishnakumar/" target="_blank" rel="noopener noreferrer"
+                    aria-label="LinkedIn">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+            </div>
+            <div class="copyright">
+                &copy; <span id="year"></span> Sanjanan Krishnakumar
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+
+</html>

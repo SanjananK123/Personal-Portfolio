@@ -1,99 +1,157 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sanjanan Krishnakumar | Business Analyst & MVP Builder</title>
-    <meta name="description"
-        content="Portfolio of Sanjanan Krishnakumar - Business Analyst & MVP Builder bridging business goals and technical delivery.">
-    <link rel="stylesheet" href="css/styles.css">
-    <!-- FontAwesome for icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sanjanan Krishnakumar | Business goals, built with technology</title>
+<meta name="description" content="Business analyst and product builder who turns business goals into working products. Strong fundamentals, AI where it pays, always learning.">
+<meta property="og:title" content="Sanjanan Krishnakumar | Business goals, built with technology">
+<meta property="og:description" content="Business analyst and product builder who turns business goals into working products. Strong fundamentals, AI where it pays, always learning.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://personal-portfolio-sanjanan.vercel.app/">
+<meta property="og:image" content="https://personal-portfolio-sanjanan.vercel.app/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@75..150,400..900&family=Instrument+Sans:wght@400;600&family=Courier+Prime:wght@700&family=Overpass:wght@400&family=Saira:wdth,wght@75..125,700..800&family=Shantell+Sans:wght@800&display=swap">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/home.css">
 </head>
-
 <body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head wrap">
+  <a class="name" href="index.html">Sanjanan Krishnakumar</a>
+  <nav aria-label="Main"><ul>
+    <li><a href="index.html#work">Work</a></li>
+    <li><a href="index.html#learning">Learning</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul></nav>
+</header>
+<main id="main">
+<section class="hero wrap">
+  <h1>Tell me the goal. I’ll wire up the technology.</h1>
+  <p class="lead">I’m Sanjanan, a business analyst who builds products. Choose a business goal and see how the same fundamentals reconnect to reach it.</p>
+  <div class="rack" id="rack">
+    <div class="goals" role="group" aria-label="Choose a business goal">
+      <button class="goal" type="button" data-goal="sales" aria-pressed="true"><b>Increase sales</b><span class="jack"></span></button>
+      <button class="goal" type="button" data-goal="profit" aria-pressed="false"><b>Increase profit</b><span class="jack"></span></button>
+      <button class="goal" type="button" data-goal="loyalty" aria-pressed="false"><b>Win customer loyalty</b><span class="jack"></span></button>
+    </div>
+    <div class="mods" role="group" aria-label="Fundamentals. The connected ones are highlighted">
+      <div class="mod on" data-mod="problem"><b>Find the real problem</b><span class="jack"></span></div>
+      <div class="mod" data-mod="process"><b>Map the process</b><span class="jack"></span></div>
+      <div class="mod" data-mod="data"><b>Model the data</b><span class="jack"></span></div>
+      <div class="mod on" data-mod="ai"><b>Apply AI where it pays</b><span class="jack"></span></div>
+      <div class="mod on" data-mod="prototype"><b>Prototype fast</b><span class="jack"></span></div>
+      <div class="mod" data-mod="measure"><b>Measure and learn</b><span class="jack"></span></div>
+    </div>
+    <div class="out" aria-live="polite">
+      <span class="jack"></span>
+      <h2>Smart Quotation Tool</h2>
+      <p>An AI-powered quoting product for equipment and machinery, from client discovery to production release.</p>
+      <a class="btn" href="work/quotation.html">Open the project</a>
+    </div>
+    <svg aria-hidden="true"></svg>
+  </div>
+  <div class="rack-foot">
+    <p>Go on, push the cables around.</p>
+    <button class="btn" type="button" id="sound" hidden>Turn sound on</button>
+  </div>
+</section>
 
-    <!-- Header & Navigation -->
-    <header class="site-header">
-        <div class="container">
-            <a href="index.html" class="logo">SK</a>
+<section class="work" id="work">
+  <div class="wrap">
+    <h2>Five products, five different worlds</h2>
+    <p class="lead">Each project page looks like the industry it belongs to, because that is where I start: learning how the business really works.</p>
+  </div>
+  <div class="tiles">
+    <a class="tile t-auto wide" href="work/automotive.html">
+      <div><h3>Automotive and spare parts</h3>
+      <p>What I’m working on now. I partner with businesses in the trade as a freelancer, shaping how they manage stock, customers and quotes.</p>
+      <span>Open the project</span></div>
+      <img src="assets/art/automotive.svg" alt="" loading="lazy" width="650" height="225">
+    </a>
+    <a class="tile t-quote" href="work/quotation.html">
+      <h3>Smart Quotation Tool</h3>
+      <p>AI-powered quoting for equipment and machinery, taken through to production release.</p>
+      <span>Open the project</span>
+      <img src="assets/art/quotation.svg" alt="" loading="lazy" width="640" height="380">
+    </a>
+    <a class="tile t-ware" href="work/warehouse.html">
+      <h3>Enterprise Warehouse Management Suite</h3>
+      <p>Requirements for the mobile app that warehouse teams carry, and for the systems it talks to.</p>
+      <span>Open the project</span>
+      <img src="assets/art/warehouse.svg" alt="" loading="lazy" width="490" height="230">
+    </a>
+    <a class="tile t-spend" href="work/spendify.html">
+      <h3>Spendify</h3>
+      <p>A personal finance tracker I designed and built as an MVP.</p>
+      <span>Open the project</span>
+      <img src="assets/art/spendify.svg" alt="" loading="lazy" width="500" height="235">
+    </a>
+    <a class="tile t-tall" href="work/tallentz.html">
+      <h3>Tallentz</h3>
+      <p>A STEM learning concept for children aged 8 to 12, built by directing a team of AI agents.</p>
+      <span>Open the project</span>
+      <img src="assets/art/tallentz.svg" alt="" loading="lazy" width="500" height="330">
+    </a>
+  </div>
+</section>
 
-            <button class="menu-toggle" aria-label="Toggle navigation">
-                <i class="fas fa-bars"></i>
-            </button>
+<section class="funds" id="fundamentals">
+  <div class="wrap in">
+    <div>
+      <h2>Tools change. These stay.</h2>
+      <p class="lead">I pick up whatever a project needs. What carries over from warehouses to finance apps to car parts is how I think.</p>
+    </div>
+    <dl>
+      <div><dt>Find the real problem</dt><dd>I sit with the people who own the goal and the people who do the work, then write down the problem they both recognise.</dd></div>
+      <div><dt>Map the process</dt><dd>Before changing anything, I draw how work moves today, including the workarounds.</dd></div>
+      <div><dt>Model the data</dt><dd>I decide what needs recording, where it lives and which system has the final say.</dd></div>
+      <div><dt>Apply AI where it pays</dt><dd>I use AI where a prediction or a first draft saves real effort, and plain rules where they do the job.</dd></div>
+      <div><dt>Prototype fast</dt><dd>A rough version people can click settles questions that a long document leaves open.</dd></div>
+      <div><dt>Measure and learn</dt><dd>I check the result against the goal, then change what isn’t working.</dd></div>
+    </dl>
+  </div>
+</section>
 
-            <nav>
-                <ul class="nav-links">
-                    <li><a href="index.html" class="active">Home</a></li>
-                    <li><a href="about.html">About</a></li>
-                    <li><a href="projects.html">Projects</a></li>
-                </ul>
-            </nav>
-        </div>
-    </header>
-
-    <!-- Main Content -->
-    <main>
-        <!-- Hero Section -->
-        <section class="hero container">
-            <div class="hero-bg"></div>
-
-            <div class="hero-content">
-                <div class="vertical-rule"></div>
-
-                <span class="section-label fade-in-up delay-0">Business Analyst & MVP Builder</span>
-                <h1 class="fade-in-up delay-0">Sanjanan Krishnakumar</h1>
-
-                <p class="tagline fade-in-up delay-150">
-                    BA intern who bridges business goals and technical delivery, now building MVPs to <span
-                        class="tagline-highlight">close the loop between strategy and execution</span>.
-                </p>
-
-                <div class="btn-group fade-in-up delay-300">
-                    <a href="projects.html" class="btn btn-primary">See My Projects</a>
-                    <a href="about.html" class="btn btn-secondary">About Me</a>
-                </div>
-
-                <div class="skills-strip fade-in-up delay-450">
-                    <span class="skill-chip">Jira</span>
-                    <span class="skill-chip">Confluence</span>
-                    <span class="skill-chip">Figma</span>
-                    <span class="skill-chip">Miro</span>
-                    <span class="skill-chip">Draw.io</span>
-                    <span class="skill-chip">Postman</span>
-                    <span class="skill-chip">SQL</span>
-                    <span class="skill-chip">Python</span>
-                </div>
-            </div>
-
-            <div class="profile-img-wrapper">
-                <div class="profile-img-container">
-                    <img src="assets/profile.jpg" alt="Sanjanan Krishnakumar">
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <!-- Footer -->
-    <footer class="site-footer">
-        <div class="container">
-            <div class="social-links">
-                <a href="https://www.linkedin.com/in/sanjanan-krishnakumar/" target="_blank" rel="noopener noreferrer"
-                    aria-label="LinkedIn">
-                    <i class="fab fa-linkedin"></i>
-                </a>
-            </div>
-            <div class="copyright">
-                &copy; <span id="year"></span> Sanjanan Krishnakumar
-            </div>
-        </div>
-    </footer>
-
-    <script src="js/main.js"></script>
-    <script>
-        document.getElementById('year').textContent = new Date().getFullYear();
-    </script>
+<section class="learn" id="learning">
+  <div class="wrap">
+    <h2>On my bench right now</h2>
+    <p class="lead">I’m always researching or trying something new. This is what has my attention at the moment.</p>
+    <div class="bench">
+      <article>
+        <h3>Research: helping spare parts businesses decide what to do with stock that won’t sell</h3>
+        <p>Small spare parts businesses in Sri Lanka hold parts that may sit for years. Some will still sell. Others only take up shelf space, and telling them apart is hard.</p>
+        <p>My final-year research at the University of Westminster is a decision-support prototype for that problem. It suggests what to do with slow-moving stock and explains why, and a person makes the final call.</p>
+      </article>
+      <div class="side">
+        <article>
+          <h3><a href="https://medium.com/@isanjanan9/ai-cant-fix-broken-processes-but-process-intelligence-can-4fcf47277a1e">AI Can’t Fix Broken Processes But Process Intelligence Can</a></h3>
+          <p>My Medium article on why companies need to understand how work really happens before AI can help them.</p>
+        </article>
+        <article>
+          <h3><a href="work/tallentz.html">Directing AI agents like a product team</a></h3>
+          <p>For Tallentz I ran separate agents for planning, design and frontend work, and approved each step myself.</p>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="contact" id="contact">
+  <div class="wrap">
+    <h2>What goal are you trying to reach?</h2>
+    <p class="lead">Tell me what the business needs to change. I’ll come back with questions first, then a way to build it.</p>
+    <div class="links">
+      <a class="btn" href="mailto:isanjanan9@gmail.com">isanjanan9@gmail.com</a>
+      <a class="btn" href="https://www.linkedin.com/in/sanjanan-krishnakumar/">Connect on LinkedIn</a>
+    </div>
+    <small>Sanjanan Krishnakumar, business analyst and product builder, Sri Lanka</small>
+  </div>
+</footer>
+<script src="js/patchbay.js"></script>
 </body>
-
 </html>

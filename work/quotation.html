@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smart Quotation Tool | Sanjanan Krishnakumar</title>
+<meta name="description" content="An AI-powered quotation tool for equipment and machinery, from client discovery to production release.">
+<meta property="og:title" content="Smart Quotation Tool | Sanjanan Krishnakumar">
+<meta property="og:description" content="An AI-powered quotation tool for equipment and machinery, from client discovery to production release.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://personal-portfolio-sanjanan.vercel.app/work/quotation.html">
+<meta property="og:image" content="https://personal-portfolio-sanjanan.vercel.app/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@75..150,400..900&family=Instrument+Sans:wght@400;600&family=Overpass:wght@400;700&display=swap">
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/worlds.css">
+</head>
+<body class="w-quote">
+<main>
+<div class="case-hero">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head wrap">
+  <a class="name" href="../index.html">Sanjanan Krishnakumar</a>
+  <nav aria-label="Main"><ul>
+    <li><a href="../index.html#work">Work</a></li>
+    <li><a href="../index.html#learning">Learning</a></li>
+    <li><a href="../about.html">About</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul></nav>
+</header>
+<div class="wrap" id="main">
+  <h1>Smart Quotation Tool</h1>
+  <p class="lead">An AI-powered tool for quoting equipment and machinery. I led the business analysis from the first client sessions through to production release.</p>
+  <div class="scene">
+    <div class="board">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="40 40 640 380" role="img" aria-label="Side drawing of an excavator with the chosen attachment"><path d="M20 372H680" stroke="#fff" stroke-width="3"/><rect x="120" y="310" width="270" height="62" rx="31" fill="#10264d"/><circle cx="153" cy="341" r="20" fill="#8fa6cf"/><circle cx="205" cy="341" r="11" fill="#8fa6cf"/><circle cx="255" cy="341" r="11" fill="#8fa6cf"/><circle cx="305" cy="341" r="11" fill="#8fa6cf"/><circle cx="357" cy="341" r="20" fill="#8fa6cf"/><rect x="205" y="288" width="110" height="24" fill="#8fa6cf"/><path d="M100 290V216q0-12 12-12h118v-78q0-12 12-12h74q10 0 15 10l34 82v84z" fill="#ffd84a"/><path d="M250 134h58l30 72v18h-88z" fill="#cfe0ff"/><path d="M118 224h90M118 242h90M118 260h90" stroke="#10264d" stroke-width="5"/><path d="M352 262L442 78l30-10 10 26-88 184z" fill="#ffd84a"/><path d="M448 66l34-6 104 138-24 20z" fill="#ffd84a"/><path d="M382 236l66-92M470 62l66 56" stroke="#10264d" stroke-width="11" stroke-linecap="round"/><path d="M400 212l36-50M490 79l34 29" stroke="#cfe0ff" stroke-width="6" stroke-linecap="round"/><circle cx="462" cy="78" r="9" fill="#10264d"/><circle cx="574" cy="208" r="9" fill="#10264d"/><circle cx="368" cy="266" r="9" fill="#10264d"/><g class="att on" data-att="bucket"><path d="M556 212l40-6q22 42-2 92l-68 8q-6-54 30-94z" fill="#10264d"/><path d="M526 306l-8 18 16-12 4 16 14-18 6 14 12-18 8 12 8-16" fill="#10264d"/></g><g class="att" data-att="breaker"><path d="M552 214h46v84h-46z" fill="#10264d"/><path d="M566 298h18v56l-9 16-9-16z" fill="#cfe0ff"/><path d="M552 236h46M552 276h46" stroke="#ffd84a" stroke-width="4"/></g><g class="att" data-att="auger"><path d="M550 214h50v34h-50z" fill="#10264d"/><path d="M571 248h8v112l-4 10-4-10z" fill="#cfe0ff"/><path d="M550 268q26 16 50-8l-2 10q-24 20-48 8z" fill="#10264d"/><path d="M550 292q26 16 50-8l-2 10q-24 20-48 8z" fill="#10264d"/><path d="M550 316q26 16 50-8l-2 10q-24 20-48 8z" fill="#10264d"/><path d="M550 340q26 16 50-8l-2 10q-24 20-48 8z" fill="#10264d"/></g><g stroke="#ffd84a" stroke-width="2" fill="none"><path d="M100 404H600M100 394V414M600 394V414M62 60V372M52 60H72M52 372H72"/></g></svg>
+      <form id="quote">
+        <fieldset><legend>Attachment</legend>
+          <label><input type="radio" name="attachment" value="bucket" checked>Bucket</label>
+          <label><input type="radio" name="attachment" value="breaker">Breaker</label>
+          <label><input type="radio" name="attachment" value="auger">Auger</label>
+        </fieldset>
+        <label class="weeks"><span>Hire length: <span id="weeks-out">2 weeks</span></span><input type="range" name="weeks" min="1" max="12" value="2"></label>
+        <fieldset><label><input type="checkbox" name="delivery" checked>Include delivery</label></fieldset>
+        <div>
+          <ul class="lines" id="lines"></ul>
+          <p class="total" aria-live="polite"><span>Quote</span><span id="total">$2,060</span></p>
+        </div>
+      </form>
+    </div>
+    <p class="demo-note">A simplified demo I made for this page, with sample prices. It shows the kind of rule a quoting tool has to handle. It is not the client’s product.</p>
+  </div>
+</div>
+</div>
+<section class="story">
+  <div class="wrap">
+    <div><h2>The goal</h2><p>Quoting machinery takes care: the right configuration, the right terms, the right price. The client wanted a smarter way to get from a customer’s request to a quote.</p></div>
+    <div><h2>What makes it hard</h2><p>Choices affect each other. Try the breaker above and the quote adds a part you never asked for, because the machine needs it. Someone has to find those rules, write them down and get them agreed before anyone can build them.</p></div>
+    <div><h2>What I did</h2><p>I led the client sessions, turned a high-level vision into technical requirements and managed the product backlog.</p><p>I also defined the requirements for the AI-driven components, and was the link between the client, developers and testers.</p></div>
+    <div><h2>Where it ended</h2><p>The tool was delivered through to production release.</p></div>
+  </div>
+</section>
+<section class="used">
+  <div class="wrap"><h2>Fundamentals I patched in</h2><ul><li>Find the real problem</li><li>Map the process</li><li>Apply AI where it pays</li><li>Prototype fast</li></ul></div>
+</section>
+<a class="next" href="warehouse.html"><div class="wrap"><p>Next project</p><strong>Enterprise Warehouse Management Suite</strong></div></a>
+</main>
+<footer class="contact" id="contact">
+  <div class="wrap">
+    <h2>What goal are you trying to reach?</h2>
+    <p class="lead">Tell me what the business needs to change. I’ll come back with questions first, then a way to build it.</p>
+    <div class="links">
+      <a class="btn" href="mailto:isanjanan9@gmail.com">isanjanan9@gmail.com</a>
+      <a class="btn" href="https://www.linkedin.com/in/sanjanan-krishnakumar/">Connect on LinkedIn</a>
+    </div>
+    <small>Sanjanan Krishnakumar, business analyst and product builder, Sri Lanka</small>
+  </div>
+</footer>
+<script src="../js/worlds.js"></script>
+</body>
+</html>

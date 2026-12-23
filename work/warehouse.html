@@ -5,9 +5,9 @@
 <style>@media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto; } }</style>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Enterprise Warehouse Management Suite | Sanjanan Krishnakumar</title>
-<meta name="description" content="Requirements for a large-scale warehouse management suite: mobile workflows, integrations and user stories.">
+<meta name="description" content="Business analysis for a suite of eight connected warehouse and logistics products, across desktop, mobile and hardware.">
 <meta property="og:title" content="Enterprise Warehouse Management Suite | Sanjanan Krishnakumar">
-<meta property="og:description" content="Requirements for a large-scale warehouse management suite: mobile workflows, integrations and user stories.">
+<meta property="og:description" content="Business analysis for a suite of eight connected warehouse and logistics products, across desktop, mobile and hardware.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://personal-portfolio-sanjanan.vercel.app/work/warehouse.html">
 <meta property="og:image" content="https://personal-portfolio-sanjanan.vercel.app/assets/og.png">
@@ -34,31 +34,34 @@
 </header>
 <div class="wrap" id="main">
   <h1>Enterprise Warehouse Management Suite</h1>
-  <p class="lead">A large-scale system for running warehouses. I led requirements gathering and owned the mobile application. Pick a box to scan what’s inside.</p>
+  <p class="lead">A suite of eight connected products covering desktop, mobile and hardware. I led requirements gathering and owned the mobile application. Pick a box to see how far it reaches.</p>
   <div class="scene">
     <div class="aisle" data-picker>
-      <div class="bay" role="group" aria-label="Pieces of the work">
-        <div class="shelf"><button class="box" type="button" data-pick="mobile"><span>Mobile workflows</span></button><i class="plain"></i><button class="box" type="button" data-pick="integration"><span>Integration requirements</span></button></div>
-        <div class="shelf"><i class="plain"></i><button class="box" type="button" data-pick="stories"><span>User stories</span></button><i class="plain"></i></div>
-        <div class="shelf"><button class="box" type="button" data-pick="demos"><span>Stakeholder demos</span></button><button class="box" type="button" data-pick="qa"><span>QA collaboration</span></button><i class="plain"></i></div>
+      <div class="bay" role="group" aria-label="Parts of the suite">
+        <div class="shelf"><button class="box" type="button" data-pick="logistics"><span>Logistics management</span></button><i class="plain"></i><button class="box" type="button" data-pick="warehouse"><span>Warehouse management</span></button></div>
+        <div class="shelf"><button class="box" type="button" data-pick="mobile"><span>Mobile app</span></button><button class="box" type="button" data-pick="vendor"><span>Vendor system</span></button><button class="box" type="button" data-pick="rfid"><span>RFID scanning</span></button></div>
+        <div class="shelf"><i class="plain"></i><button class="box" type="button" data-pick="vending"><span>Vending machines</span></button><button class="box" type="button" data-pick="stores"><span>Unmanned stores</span></button></div>
       </div>
       <div class="scanner"><div class="screen" aria-live="polite"><div class="bars"></div>
-        <article class="detail" data-detail="mobile"><h2>Mobile workflows</h2><p>I owned the functional requirements for the mobile application: what a person on the warehouse floor sees and does at each step.</p></article>
-        <article class="detail" data-detail="integration"><h2>Integration requirements</h2><p>The suite is several applications that have to agree with each other. I defined what passes between them and when.</p></article>
-        <article class="detail" data-detail="stories"><h2>User stories</h2><p>I wrote the user stories that design, development and testing all used as their single source of truth.</p></article>
-        <article class="detail" data-detail="demos"><h2>Stakeholder demos</h2><p>I ran demos for stakeholders, so they could see the product and commit to it before it was finished.</p></article>
-        <article class="detail" data-detail="qa"><h2>QA collaboration</h2><p>I worked with testers to check that what was built matched what the business had asked for.</p></article>
+        <article class="detail" data-detail="logistics"><h2>Logistics management</h2><p>The main system for logistics operations, and one of eight connected products in the suite.</p></article>
+          <article class="detail" data-detail="warehouse"><h2>Warehouse management</h2><p>The system for running the warehouse itself, used alongside the rest of the suite.</p></article>
+          <article class="detail" data-detail="mobile"><h2>Mobile app</h2><p>The application for workers on site. I owned the functional requirements for this one.</p></article>
+          <article class="detail" data-detail="vendor"><h2>Vendor system</h2><p>A dedicated system for the vendor side of the operation.</p></article>
+          <article class="detail" data-detail="rfid"><h2>RFID scanning</h2><p>The suite uses RFID technology for scanning in the warehouse.</p></article>
+          <article class="detail" data-detail="vending"><h2>Vending machines</h2><p>The work reached hardware too. The business analysts, including me, defined the software behind it.</p></article>
+          <article class="detail" data-detail="stores"><h2>Unmanned stores</h2><p>Stores that run without staff. Their software was also defined by the business analysts, including me.</p></article>
       </div></div>
     </div>
+    <p class="demo-note">This project is under a non-disclosure agreement, so this page covers its scope and my role, not how the products work.</p>
   </div>
 </div>
 </div>
 <div class="floor" aria-hidden="true"></div>
 <section class="story">
   <div class="wrap">
-    <div><h2>The goal</h2><p>A warehouse makes money by moving goods accurately with little wasted effort. The suite had to support that across several connected applications, including one that staff carry with them.</p></div>
-    <div><h2>What makes it hard</h2><p>When two systems both hold a stock figure, one of them will eventually be wrong. Requirements have to say which system has the final word, for every piece of data that crosses between them.</p></div>
-    <div><h2>What I did</h2><p>I led requirements gathering, owned the functional requirements for the mobile app and defined the integration requirements between applications. I worked with UI and UX designers and testers throughout.</p></div>
+    <div><h2>The goal</h2><p>Support large-scale warehouse and logistics operations with one connected suite, for people at a desk and people on site.</p></div>
+    <div><h2>What makes it hard</h2><p>Scale. With eight products, a decision in one can affect the others, and requirements have to make sense across desktop, mobile and hardware.</p></div>
+    <div><h2>What I did</h2><p>I led requirements gathering, owned the functional requirements for the mobile application and defined integration requirements across the suite.</p><p>I also wrote user stories, worked with designers and testers, and ran stakeholder demos.</p></div>
     <div><h2>What came of it</h2><p>The user stories became the single source of truth for the teams involved, and the demos helped secure stakeholder support.</p></div>
   </div>
 </section>

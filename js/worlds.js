@@ -26,36 +26,6 @@ if (spread) {
   move();
 }
 
-// Quotation: a small rules engine. Sample prices.
-const quote = document.getElementById('quote');
-if (quote) {
-  const money = (n) => (n < 0 ? '-' : '') + '$' + Math.abs(n).toLocaleString('en-US');
-  const ATTACH = { bucket: ['Digging bucket', 0], breaker: ['Hydraulic breaker', 340], auger: ['Auger drive', 210] };
-  const price = () => {
-    const att = quote.attachment.value, weeks = +quote.weeks.value, lines = [];
-    const add = (name, amount, why = '') => lines.push({ name, amount, why });
-    add(`Excavator, ${weeks} ${weeks === 1 ? 'week' : 'weeks'}`, 900 * weeks);
-    add(ATTACH[att][0], ATTACH[att][1] * weeks, att === 'bucket' ? 'Included with the machine' : '');
-    if (att === 'breaker') add('Hydraulic line kit', 180, 'Added by rule: a breaker cannot run without it');
-    if (weeks >= 4) add('Long hire discount', -Math.round(lines.reduce((s, l) => s + l.amount, 0) * .12), 'Applied by rule: 12% from four weeks');
-    if (quote.delivery.checked) add('Delivery and collection', 260);
-    document.querySelectorAll('.att').forEach((g) => g.classList.toggle('on', g.dataset.att === att));
-    document.getElementById('weeks-out').textContent = weeks + (weeks === 1 ? ' week' : ' weeks');
-    document.getElementById('lines').replaceChildren(...lines.map((l) => {
-      const li = document.createElement('li'), text = document.createElement('span'), amount = document.createElement('b');
-      text.textContent = l.name;
-      if (l.why) { const s = document.createElement('small'); s.textContent = l.why; text.append(s); }
-      amount.textContent = money(l.amount);
-      li.append(text, amount);
-      return li;
-    }));
-    document.getElementById('total').textContent = money(lines.reduce((s, l) => s + l.amount, 0));
-  };
-  quote.addEventListener('input', price);
-  quote.addEventListener('submit', (e) => e.preventDefault());
-  price();
-}
-
 // Spendify: print a receipt line per expense.
 const till = document.getElementById('till');
 if (till) {

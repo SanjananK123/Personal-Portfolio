@@ -14,6 +14,8 @@ Tools are never listed as the headline. The interaction makes the argument: the 
 - Projects: automotive and spare parts (stock, customers and quotes), Smart Quotation Tool (equipment and machinery), Enterprise Warehouse Management Suite, Spendify, Tallentz.
 - Current research and Medium articles are included.
 - Contact: LinkedIn and email.
+- The quotation tool and warehouse suite are under NDA: show scope and role, never how the products work.
+- Research stays high level until it is published.
 
 ## Style
 | Token | Value | Use |
@@ -28,7 +30,7 @@ Type: Anybody (display), Instrument Sans (reading). Sentence case, one colour pe
 | Project | World | Interaction |
 |---|---|---|
 | Automotive | red parts catalogue | separate a brake assembly, choose a part |
-| Quotation | blue machinery drawing | configure an excavator, watch the quote change |
+| Quotation | blue machinery drawing | swap an excavator attachment to see each stage of the work |
 | Warehouse | yellow racking | scan a box |
 | Spendify | pink, till receipt | add spending, receipt prints |
 | Tallentz | dusk indigo | questions light fireflies |

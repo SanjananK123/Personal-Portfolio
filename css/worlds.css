@@ -44,7 +44,7 @@
 .w-auto .story { background: #1d1f22; }
 .w-auto .used { background: #1d1f22; }
 
-/* Quotation: a machinery drawing that prices itself */
+/* Quotation: a machinery drawing with swappable attachments */
 .w-quote { --bg: #1f56b5; --fg: #fff; --focus: #ffd84a; --head: Overpass, sans-serif; }
 .w-quote .case-hero { view-transition-name: w-quote; background: linear-gradient(#ffffff1c 1px, transparent 1px) 0 0/32px 32px, linear-gradient(90deg, #ffffff1c 1px, transparent 1px) 0 0/32px 32px; }
 .w-quote h1 { font-weight: 400; font-stretch: 100%; }
@@ -53,19 +53,9 @@
 .w-quote .board svg { width: 100%; display: block; }
 .w-quote .att { display: none; }
 .w-quote .att.on { display: block; }
-.w-quote form { background: #fff; color: #10264d; --focus: #1f56b5; padding: clamp(18px, 2.4vw, 32px); }
-.w-quote fieldset { border: 0; margin: 0 0 16px; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
-.w-quote legend, .w-quote .weeks { font-weight: 600; margin-bottom: 8px; }
-.w-quote fieldset label { display: inline-flex; align-items: center; min-height: 44px; padding: 6px 14px; border: 2px solid #10264d; cursor: pointer; }
-.w-quote fieldset label:has(:checked) { background: #ffd84a; }
-.w-quote fieldset label:has(:focus-visible) { outline: 3px solid var(--focus); outline-offset: 3px; }
-.w-quote fieldset input { position: absolute; opacity: 0; }
-.w-quote .weeks { display: grid; }
-.w-quote input[type=range] { width: 100%; height: 44px; accent-color: #1f56b5; }
-.w-quote .lines li { display: flex; justify-content: space-between; gap: 16px; padding-block: 7px; }
-.w-quote .lines small { display: block; font-size: 14px; line-height: 1.35; }
-.w-quote .lines b { white-space: nowrap; font-variant-numeric: tabular-nums; }
-.w-quote .total { display: flex; justify-content: space-between; font: 700 27px/1.2 Overpass, sans-serif; border-top: 3px solid; padding-top: 12px; margin-top: 8px; }
+.w-quote .sheet { background: #fff; color: #10264d; --focus: #1f56b5; padding: clamp(18px, 2.4vw, 32px); }
+.w-quote .tabs { flex-direction: column; margin-bottom: 22px; }
+.w-quote .tabs button[aria-pressed=true] { background: #ffd84a; }
 .w-quote .story { background: #fff; color: #10264d; --focus: #1f56b5; }
 .w-quote .used { background: #fff; color: #10264d; }
 
@@ -130,5 +120,8 @@
   .story .wrap, .w-auto .plate, .w-quote .board, .w-ware .aisle, .w-spend .till, .w-tall .dusk { grid-template-columns: 1fr; }
   .w-ware .shelf { flex-wrap: wrap; }
   .w-ware .plain { display: none; }
+  .w-ware .shelf { gap: 7px; padding-inline: 8px; }
+  .w-ware .box { padding: 6px; }
+  .w-ware .box span { padding: 4px 6px; font-size: 14px; font-stretch: 85%; }
   .w-ware .scanner { width: 100%; max-width: 420px; justify-self: center; }
 }

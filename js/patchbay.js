@@ -6,7 +6,7 @@
 
   const GOALS = {
     sales: { mods: ['problem', 'ai', 'prototype'], title: 'Smart Quotation Tool', text: 'An AI-powered quoting product for equipment and machinery, from client discovery to production release.', href: 'work/quotation.html' },
-    profit: { mods: ['process', 'data', 'measure'], title: 'Enterprise Warehouse Management Suite', text: 'Mobile workflows and integrations defined for a large-scale warehouse operation.', href: 'work/warehouse.html' },
+    profit: { mods: ['process', 'data', 'measure'], title: 'Enterprise Warehouse Management Suite', text: 'A suite of eight connected products for large-scale warehouse and logistics operations.', href: 'work/warehouse.html' },
     loyalty: { mods: ['problem', 'data', 'prototype'], title: 'Automotive and spare parts', text: 'Current freelance work on stock, customers and quotes for businesses in the trade.', href: 'work/automotive.html' }
   };
   const COLOURS = ['#ff6a1f', '#ffe14d', '#4fb3ff', '#ff6a1f'];

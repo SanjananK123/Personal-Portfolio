@@ -1,7 +1,5 @@
 /* Shared by every page: tokens, type, header, footer. Project themes live in worlds.css. */
-@media (prefers-reduced-motion: no-preference) {
-  @view-transition { navigation: auto; }
-}
+/* The page transition rule sits in each page's head so it is known before first paint. */
 
 :root {
   --plum: #3b1740;

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>@media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto; } }</style>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spendify | Sanjanan Krishnakumar</title>
+<meta name="description" content="A personal finance tracker designed and built as an MVP.">
+<meta property="og:title" content="Spendify | Sanjanan Krishnakumar">
+<meta property="og:description" content="A personal finance tracker designed and built as an MVP.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://personal-portfolio-sanjanan.vercel.app/work/spendify.html">
+<meta property="og:image" content="https://personal-portfolio-sanjanan.vercel.app/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@75..150,400..900&family=Instrument+Sans:wght@400;600&family=Courier+Prime:wght@400;700&display=swap">
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/worlds.css">
+</head>
+<body class="w-spend">
+<main>
+<div class="case-hero">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head wrap">
+  <a class="name" href="../index.html">Sanjanan Krishnakumar</a>
+  <nav aria-label="Main"><ul>
+    <li><a href="../index.html#work">Work</a></li>
+    <li><a href="../index.html#learning">Learning</a></li>
+    <li><a href="../about.html">About</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul></nav>
+</header>
+<div class="wrap" id="main">
+  <h1>Spendify</h1>
+  <p class="lead">A personal finance tracker I took from a user problem to a working MVP. Add some spending and watch the receipt.</p>
+  <div class="scene">
+    <div class="till">
+      <div>
+        <h2>Add an expense</h2>
+        <div class="tabs" id="till"><button type="button" data-name="Groceries" data-value="23.4">Groceries, 23.40</button><button type="button" data-name="Transport" data-value="12">Transport, 12.00</button><button type="button" data-name="Coffee" data-value="4.5">Coffee, 4.50</button><button type="button" data-name="Phone bill" data-value="15">Phone bill, 15.00</button><button type="button" data-name="Cinema" data-value="11">Cinema, 11.00</button><button type="button">Clear the receipt</button></div>
+        <p class="demo-note">A small demo for this page, with sample amounts.</p>
+      </div>
+      <div class="receipt">
+        <strong>Your week</strong>
+        <ul id="items"><li><span>Groceries</span><span>42.10</span></li><li><span>Transport</span><span>18.00</span></li></ul>
+        <p class="sum"><span>Total</span><span id="sum">60.10</span></p>
+        <p id="insight" aria-live="polite">Groceries is your largest cost, at 70% of spending.</p>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+<section class="story">
+  <div class="wrap">
+    <div><h2>The goal</h2><p>Help people see where their money goes, so they can decide what to change.</p></div>
+    <div><h2>Why I built it</h2><p>I wanted to do the whole job myself. As an analyst I hand requirements to a team. Here I had to live with my own requirements and build them.</p></div>
+    <div><h2>What I did</h2><p>I started with the user problem, cut it down to what a first version needed, then designed and shipped it.</p></div>
+    <div><h2>Where it stands</h2><p>It is an MVP: a working first version, with room to grow.</p></div>
+  </div>
+</section>
+<section class="used">
+  <div class="wrap"><h2>Fundamentals I patched in</h2><ul><li>Find the real problem</li><li>Prototype fast</li><li>Measure and learn</li></ul></div>
+</section>
+<a class="next" href="tallentz.html"><div class="wrap"><p>Next project</p><strong>Tallentz</strong></div></a>
+</main>
+<footer class="contact" id="contact">
+  <div class="wrap">
+    <h2>What goal are you trying to reach?</h2>
+    <p class="lead">Tell me what the business needs to change. I’ll come back with questions first, then a way to build it.</p>
+    <div class="links">
+      <a class="btn" href="mailto:isanjanan9@gmail.com">isanjanan9@gmail.com</a>
+      <a class="btn" href="https://www.linkedin.com/in/sanjanan-krishnakumar/">Connect on LinkedIn</a>
+    </div>
+    <small>Sanjanan Krishnakumar, business analyst and product builder, Sri Lanka</small>
+  </div>
+</footer>
+<script src="../js/worlds.js"></script>
+</body>
+</html>

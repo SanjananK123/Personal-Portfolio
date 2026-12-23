@@ -1,135 +1,62 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About | Sanjanan Krishnakumar</title>
-    <meta name="description" content="About Sanjanan Krishnakumar - Business Analyst & MVP Builder.">
-    <link rel="stylesheet" href="css/styles.css">
-    <!-- FontAwesome for icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<meta charset="utf-8">
+<style>@media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto; } }</style>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About | Sanjanan Krishnakumar</title>
+<meta name="description" content="Sanjanan Krishnakumar is a business analyst and product builder in Sri Lanka who uses technology to help businesses reach their goals.">
+<meta property="og:title" content="About | Sanjanan Krishnakumar">
+<meta property="og:description" content="Sanjanan Krishnakumar is a business analyst and product builder in Sri Lanka who uses technology to help businesses reach their goals.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://personal-portfolio-sanjanan.vercel.app/about.html">
+<meta property="og:image" content="https://personal-portfolio-sanjanan.vercel.app/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@75..150,400..900&family=Instrument+Sans:wght@400;600&display=swap">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/about.css">
 </head>
-
 <body>
-
-    <!-- Header & Navigation -->
-    <header class="site-header">
-        <div class="container">
-            <a href="index.html" class="logo">SK</a>
-
-            <button class="menu-toggle" aria-label="Toggle navigation">
-                <i class="fas fa-bars"></i>
-            </button>
-
-            <nav>
-                <ul class="nav-links">
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="about.html" class="active">About</a></li>
-                    <li><a href="projects.html">Projects</a></li>
-                </ul>
-            </nav>
-        </div>
-    </header>
-
-    <!-- Main Content -->
-    <main class="container">
-        <section class="reveal">
-            <div class="page-header">
-                <div class="section-divider"></div>
-                <span class="section-label">Introduction</span>
-                <h1>About Me</h1>
-                <p>
-                    I am a Business Analyst with a passion for transforming complex business needs into elegant,
-                    functional digital products. Throughout my experience, including my internship, I've honed my
-                    ability to foster cross-functional collaboration and ensure alignment between stakeholders and
-                    technical teams.
-                </p>
-                <p>
-                    Now, I am expanding my skill set by building MVPs (Minimum Viable Products). This hands-on approach
-                    allows me to close the loop between strategic requirement gathering and actual execution, ensuring
-                    the solutions I design are both visionary and technically viable.
-                </p>
-            </div>
-
-            <div class="about-grid">
-                <!-- Left Column -->
-                <div>
-                    <div class="about-section reveal">
-                        <h3>Education</h3>
-                        <p><strong>BSc Business Information Systems</strong><br>
-                            University of Westminster</p>
-                    </div>
-
-                    <div class="about-section reveal">
-                        <h3>How I Work</h3>
-                        <ul class="about-list">
-                            <li><strong>Requirement Gathering:</strong> Eliciting and distilling complex needs into
-                                clear, actionable user stories.</li>
-                            <li><strong>Stakeholder Communication:</strong> Bridging the gap between non-technical
-                                stakeholders and development teams.</li>
-                            <li><strong>Agile Delivery:</strong> Navigating iterative development to ensure continuous
-                                value delivery.</li>
-                            <li><strong>Bridging Business & Tech:</strong> Aligning product strategy with robust
-                                technical implementation.</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Right Column -->
-                <div>
-                    <div class="about-section reveal">
-                        <h3>Tools & Skills</h3>
-                        <div class="skills-columns">
-                            <div>
-                                <p
-                                    style="font-weight: 500; color: var(--color-text-main); margin-bottom: var(--spacing-xs);">
-                                    BA Tools</p>
-                                <div class="skills-strip">
-                                    <span class="skill-chip">Jira</span>
-                                    <span class="skill-chip">Confluence</span>
-                                    <span class="skill-chip">Miro</span>
-                                    <span class="skill-chip">Figma</span>
-                                    <span class="skill-chip">Draw.io</span>
-                                    <span class="skill-chip">Postman</span>
-                                    <span class="skill-chip">Visily</span>
-                                </div>
-                            </div>
-                            <div>
-                                <p
-                                    style="font-weight: 500; color: var(--color-text-main); margin-bottom: var(--spacing-xs);">
-                                    Technical Skills</p>
-                                <div class="skills-strip">
-                                    <span class="skill-chip">SQL</span>
-                                    <span class="skill-chip">Python (Beginner)</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <!-- Footer -->
-    <footer class="site-footer">
-        <div class="container">
-            <div class="social-links">
-                <a href="https://www.linkedin.com/in/sanjanan-krishnakumar/" target="_blank" rel="noopener noreferrer"
-                    aria-label="LinkedIn">
-                    <i class="fab fa-linkedin"></i>
-                </a>
-            </div>
-            <div class="copyright">
-                &copy; <span id="year"></span> Sanjanan Krishnakumar
-            </div>
-        </div>
-    </footer>
-
-    <script src="js/main.js"></script>
-    <script>
-        document.getElementById('year').textContent = new Date().getFullYear();
-    </script>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head wrap">
+  <a class="name" href="index.html">Sanjanan Krishnakumar</a>
+  <nav aria-label="Main"><ul>
+    <li><a href="index.html#work">Work</a></li>
+    <li><a href="index.html#learning">Learning</a></li>
+    <li><a href="about.html" aria-current="page">About</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul></nav>
+</header>
+<main id="main">
+<section class="about wrap">
+  <div>
+    <h1>I start with the business and stay until it’s built.</h1>
+    <p class="lead">I’m Sanjanan Krishnakumar, a business analyst and product builder in Sri Lanka. I help businesses reach a goal, such as more sales, better profit or stronger customer relationships, by working out what to build and then getting it built.</p>
+  </div>
+  <figure><img src="assets/profile.jpg" width="400" height="400" alt="Sanjanan Krishnakumar in a grey suit and glasses, arms folded"></figure>
+</section>
+<section class="how">
+  <div class="wrap in">
+    <div><h2>From requirements to products</h2><p>I began in business analysis: gathering requirements, writing user stories, and keeping clients, developers and testers working from the same picture. I did that on an enterprise warehouse suite and an AI-powered quotation tool.</p><p>Then I started building MVPs myself. Doing both means I know what a requirement costs to build, and what a feature is worth to the business.</p></div>
+    <div><h2>Working with me</h2><p>I freelance with businesses that know where they want to get to and need someone to guide the technical side. At the moment that is mostly in automotive and spare parts.</p><p>You can expect plain language, early prototypes, and an honest answer when technology isn’t the fix.</p></div>
+    <div><h2>Always learning</h2><p>I’m finishing a BSc in Business Information Systems at the University of Westminster. My research there looks at how technology can support better business decisions, and I’ll share more once it’s published.</p><p>I write about process intelligence and AI <a href="https://medium.com/@isanjanan9/ai-cant-fix-broken-processes-but-process-intelligence-can-4fcf47277a1e">on Medium</a>, and I test new AI tools by building real things with them.</p></div>
+    <div><h2>Picking up new tools</h2><p>Every project so far has needed a different set of tools, and I expect the next one will too. I learn the business first, choose what fits, and get up to speed on it quickly.</p></div>
+  </div>
+</section>
+</main>
+<footer class="contact" id="contact">
+  <div class="wrap">
+    <h2>What goal are you trying to reach?</h2>
+    <p class="lead">Tell me what the business needs to change. I’ll come back with questions first, then a way to build it.</p>
+    <div class="links">
+      <a class="btn" href="mailto:isanjanan9@gmail.com">isanjanan9@gmail.com</a>
+      <a class="btn" href="https://www.linkedin.com/in/sanjanan-krishnakumar/">Connect on LinkedIn</a>
+    </div>
+    <small>Sanjanan Krishnakumar, business analyst and product builder, Sri Lanka</small>
+  </div>
+</footer>
 </body>
-
 </html>

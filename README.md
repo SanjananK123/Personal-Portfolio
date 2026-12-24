@@ -14,6 +14,10 @@ python3 -m http.server 8000
 
 Then open http://localhost:8000.
 
+## Add an article
+
+In `index.html`, find the Articles section. Copy one `<li>` block to the top of the list and change the link, title, summary and date.
+
 ## Where things are
 
 | Path | What it holds |

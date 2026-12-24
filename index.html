@@ -9,31 +9,54 @@
 <meta property="og:title" content="Sanjanan Krishnakumar | Business goals, built with technology">
 <meta property="og:description" content="Business analyst and product builder who turns business goals into working products. Strong fundamentals, AI where it pays, always learning.">
 <meta property="og:type" content="website">
+<link rel="canonical" href="https://personal-portfolio-sanjanan.vercel.app/">
+<meta name="theme-color" content="#3b1740">
+<meta property="og:site_name" content="Sanjanan Krishnakumar">
 <meta property="og:url" content="https://personal-portfolio-sanjanan.vercel.app/">
 <meta property="og:image" content="https://personal-portfolio-sanjanan.vercel.app/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A patchbay of business goals and fundamentals joined by coloured cables">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@75..150,400..900&family=Instrument+Sans:wght@400;600&family=Courier+Prime:wght@700&family=Overpass:wght@400&family=Saira:wdth,wght@75..125,700..800&family=Shantell+Sans:wght@800&display=swap">
 <link rel="stylesheet" href="css/base.css">
 <link rel="stylesheet" href="css/home.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Sanjanan Krishnakumar",
+  "jobTitle": "Business analyst and product builder",
+  "url": "https://personal-portfolio-sanjanan.vercel.app/",
+  "image": "https://personal-portfolio-sanjanan.vercel.app/assets/profile.jpg",
+  "award": "Outstanding Intern of the Year 2025, Zone24x7",
+  "knowsAbout": ["Business analysis", "Equipment as a service", "Automotive and spare parts"],
+  "sameAs": ["https://www.linkedin.com/in/sanjanan-krishnakumar/", "https://medium.com/@isanjanan9", "https://github.com/SanjananK123"]
+}
+</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-head wrap">
   <a class="name" href="index.html">Sanjanan Krishnakumar</a>
-  <nav aria-label="Main"><ul>
-    <li><a href="index.html#work">Work</a></li>
-    <li><a href="index.html#learning">Learning</a></li>
-    <li><a href="about.html">About</a></li>
-    <li><a href="#contact">Contact</a></li>
-  </ul></nav>
+  <nav aria-label="Main">
+    <ul>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#articles">Articles</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
 </header>
 <main id="main">
 <section class="hero wrap">
   <h1>Tell me the goal. I’ll wire up the technology.</h1>
-  <p class="lead">I’m Sanjanan, a business analyst who builds products. Choose a business goal and see how the same fundamentals reconnect to reach it.</p>
+  <p class="lead">I’m Sanjanan, a business analyst who builds products. I’m open to roles and freelance projects. Choose a business goal and see which fundamentals I’d start with.</p>
   <div class="rack" id="rack">
     <div class="goals" role="group" aria-label="Choose a business goal">
       <button class="goal" type="button" data-goal="sales" aria-pressed="true"><b>Increase sales</b><span class="jack"></span></button>
@@ -42,17 +65,18 @@
     </div>
     <div class="mods" role="group" aria-label="Fundamentals. The connected ones are highlighted">
       <div class="mod on" data-mod="problem"><b>Find the real problem</b><span class="jack"></span></div>
-      <div class="mod" data-mod="process"><b>Map the process</b><span class="jack"></span></div>
+      <div class="mod on" data-mod="process"><b>Map the process</b><span class="jack"></span></div>
       <div class="mod" data-mod="data"><b>Model the data</b><span class="jack"></span></div>
       <div class="mod on" data-mod="ai"><b>Apply AI where it pays</b><span class="jack"></span></div>
-      <div class="mod on" data-mod="prototype"><b>Prototype fast</b><span class="jack"></span></div>
+      <div class="mod" data-mod="prototype"><b>Prototype fast</b><span class="jack"></span></div>
       <div class="mod" data-mod="measure"><b>Measure and learn</b><span class="jack"></span></div>
     </div>
-    <div class="out" aria-live="polite">
+    <div class="out" aria-live="polite" aria-atomic="true">
       <span class="jack"></span>
       <h2>Smart Quotation Tool</h2>
       <p>An AI-powered quoting product for equipment and machinery, from client discovery to production release.</p>
-      <a class="btn" href="work/quotation.html">Open the project</a>
+      <p class="vh" id="uses">Uses: Find the real problem, Map the process, Apply AI where it pays.</p>
+      <a class="btn" href="work/quotation.html">Open related project</a>
     </div>
     <svg aria-hidden="true"></svg>
   </div>
@@ -62,9 +86,28 @@
   </div>
 </section>
 
+<section class="ways">
+  <div class="wrap">
+    <h2>Two ways to work with me</h2>
+    <p class="lead">The job is the same in both: understand the business, decide what to build, and see it through.</p>
+    <div class="pair">
+      <article>
+        <h3>On your team</h3>
+        <p>Hire me as a business analyst or for a product role. I run client sessions, write requirements and user stories, manage the backlog, and keep clients, developers and testers working from the same picture.</p>
+        <a href="#experience">See my experience</a>
+      </article>
+      <article>
+        <h3>On your project</h3>
+        <p>Bring me in as a freelancer. We start with what you want to change. I plan what to build first, show you an early prototype, and guide the technical side as it takes shape.</p>
+        <a href="#contact">Tell me about your project</a>
+      </article>
+    </div>
+  </div>
+</section>
+
 <section class="work" id="work">
   <div class="wrap">
-    <h2>Five products, five different worlds</h2>
+    <h2>Five projects, five different worlds</h2>
     <p class="lead">Each project page looks like the industry it belongs to, because that is where I start: learning how the business really works.</p>
   </div>
   <div class="tiles">
@@ -94,7 +137,7 @@
     </a>
     <a class="tile t-tall" href="work/tallentz.html">
       <h3>Tallentz</h3>
-      <p>A STEM learning concept for children aged 8 to 12, built by directing a team of AI agents.</p>
+      <p>A landing page for a children’s STEM learning concept, built by directing a team of AI agents.</p>
       <span>Open the project</span>
       <img src="assets/art/tallentz.svg" alt="" loading="lazy" width="500" height="330">
     </a>
@@ -118,34 +161,92 @@
   </div>
 </section>
 
+<section class="domains" id="industries">
+  <div class="wrap">
+    <h2>Industries I know well</h2>
+    <p class="lead">I can learn a new industry quickly. These are the two I already know best.</p>
+    <div class="pair">
+      <article>
+        <h3>Equipment as a service</h3>
+        <p>The customer pays to use equipment instead of buying it, and the provider usually stays responsible for it. Contracts, billing, maintenance and the condition of each machine become parts of one problem, so I look at how they fit together before suggesting a system.</p>
+      </article>
+      <article>
+        <h3>Automotive</h3>
+        <p>Parts businesses depend on having the right part and answering quickly. I look at how stock, customers and quotes connect, and where enquiries get lost. This is also where I’m freelancing now.</p>
+        <a href="work/automotive.html">See the automotive work</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="exp" id="experience">
+  <div class="wrap in">
+    <div>
+      <h2>Experience</h2>
+      <article>
+        <h3>Business analyst intern, Zone24x7</h3>
+        <p>I gathered requirements, wrote user stories, ran demos, and worked with designers, developers and testers to turn business needs into software.</p>
+      </article>
+      <article>
+        <h3>Freelance business analyst and product builder</h3>
+        <p>My current work. I guide businesses on what to build and why, mostly in automotive and spare parts.</p>
+      </article>
+    </div>
+    <div class="award">
+      <svg viewBox="0 0 120 120" aria-hidden="true"><path d="M38 66 26 116l34-18 34 18-12-50z" fill="#4fb3ff"/><circle cx="60" cy="48" r="44" fill="#ffe14d"/><circle cx="60" cy="48" r="27" fill="#23102a" stroke="#fff" stroke-width="7"/></svg>
+      <h3>Outstanding Intern of the Year 2025</h3>
+      <p>Awarded by Zone24x7 for my contribution as an intern.</p>
+    </div>
+  </div>
+</section>
+
+<section class="articles" id="articles">
+  <div class="wrap">
+    <h2>Articles</h2>
+    <p class="lead">I write about what I learn between business operations, data and AI.</p>
+    <!-- Newest first. To add an article, copy one <li> block and change the link, title, summary and date. -->
+    <ul>
+      <li>
+        <time datetime="2026-07-18">18 July 2026</time>
+        <div>
+          <h3><a href="https://medium.com/@isanjanan9/who-owns-the-truth-solving-the-erp-wms-integration-puzzle-47ac1db8188a">Who Owns the Truth? Solving the ERP–WMS Integration Puzzle</a></h3>
+          <p>Everyone wants the ERP and the warehouse system in sync. The harder question is which one to believe when they disagree.</p>
+        </div>
+      </li>
+      <li>
+        <time datetime="2026-06-30">30 June 2026</time>
+        <div>
+          <h3><a href="https://medium.com/@isanjanan9/ai-cant-fix-broken-processes-but-process-intelligence-can-4fcf47277a1e">AI Can’t Fix Broken Processes But Process Intelligence Can</a></h3>
+          <p>Why companies need to understand how work really happens before AI can help them.</p>
+        </div>
+      </li>
+    </ul>
+    <a class="btn" href="https://medium.com/@isanjanan9">Follow me on Medium</a>
+  </div>
+</section>
+
 <section class="learn" id="learning">
   <div class="wrap">
     <h2>On my bench right now</h2>
     <p class="lead">I’m always researching or trying something new. This is what has my attention at the moment.</p>
-    <div class="bench">
+    <div class="pair">
       <article>
-        <h3>Research: technology that supports better business decisions</h3>
-        <p>My final-year research at the University of Westminster looks at how technology can help businesses make better decisions.</p>
-        <p>It isn’t published yet, so I’m keeping the details to myself for now. I’ll share more here when it is.</p>
+        <h3>Research into better business decisions</h3>
+        <p>My final-year research at the University of Westminster looks at how technology can help businesses make better decisions. It isn’t published yet, so I’ll share more here when it is.</p>
       </article>
-      <div class="side">
-        <article>
-          <h3><a href="https://medium.com/@isanjanan9/ai-cant-fix-broken-processes-but-process-intelligence-can-4fcf47277a1e">AI Can’t Fix Broken Processes But Process Intelligence Can</a></h3>
-          <p>My Medium article on why companies need to understand how work really happens before AI can help them.</p>
-        </article>
-        <article>
-          <h3><a href="work/tallentz.html">Directing AI agents like a product team</a></h3>
-          <p>For Tallentz I ran separate agents for planning, design and frontend work, and approved each step myself.</p>
-        </article>
-      </div>
+      <article>
+        <h3>Directing AI agents like a product team</h3>
+        <p>For Tallentz I ran separate agents for planning, design and frontend work, and approved each step myself.</p>
+        <a href="work/tallentz.html">See how Tallentz was built</a>
+      </article>
     </div>
   </div>
 </section>
 </main>
 <footer class="contact" id="contact">
   <div class="wrap">
-    <h2>What goal are you trying to reach?</h2>
-    <p class="lead">Tell me what the business needs to change. I’ll come back with questions first, then a way to build it.</p>
+    <h2>Hiring, or have a project in mind?</h2>
+    <p class="lead">If you’re hiring, send me the role and what the team is working on. If you have a project, tell me what you want to change. A few lines is enough.</p>
     <div class="links">
       <a class="btn" href="mailto:isanjanan9@gmail.com">isanjanan9@gmail.com</a>
       <a class="btn" href="https://www.linkedin.com/in/sanjanan-krishnakumar/">Connect on LinkedIn</a>

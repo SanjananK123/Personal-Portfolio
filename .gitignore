@@ -18,4 +18,4 @@ implementation_plan.md
 task.md
 walkthrough.md
 *.jpg
-!assets/profile.jpg
+!assets/**/*.jpg

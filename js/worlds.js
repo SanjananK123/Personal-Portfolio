@@ -1,5 +1,4 @@
 // Interactions for the project pages. Everything they reveal is already in the HTML.
-document.documentElement.classList.add('js');
 
 // Choose an item (tab, box or drawing part) and show its detail.
 document.querySelectorAll('[data-picker]').forEach((root) => {
@@ -26,33 +25,36 @@ if (spread) {
   move();
 }
 
-// Spendify: print a receipt line per expense.
-const till = document.getElementById('till');
-if (till) {
+// Spendify: print a receipt line per category, adding repeats to the same line.
+const expenses = document.getElementById('expenses');
+if (expenses) {
   const list = document.getElementById('items'), note = document.getElementById('insight');
-  let items = [];
+  const spent = new Map();
   const update = () => {
-    const sum = {};
-    items.forEach(([n, v]) => { sum[n] = (sum[n] || 0) + v; });
-    const total = items.reduce((s, i) => s + i[1], 0), top = Object.entries(sum).sort((a, b) => b[1] - a[1])[0];
+    const total = [...spent.values()].reduce((sum, s) => sum + s.amount, 0);
+    const [top] = [...spent].sort((a, b) => b[1].amount - a[1].amount);
     document.getElementById('sum').textContent = total.toFixed(2);
-    note.textContent = top ? `${top[0]} is your largest cost, at ${Math.round(top[1] / total * 100)}% of spending.` : 'Nothing spent yet. Add an expense to start the receipt.';
+    note.textContent = top ? `${top[0]} is your largest cost, at ${Math.round(top[1].amount / total * 100)}% of spending.` : 'Nothing spent yet. Add an expense to start the receipt.';
   };
   const print = (name, value) => {
-    items.push([name, value]);
-    const li = document.createElement('li');
-    li.innerHTML = '<span></span><span></span>';
-    li.firstChild.textContent = name;
-    li.lastChild.textContent = value.toFixed(2);
-    list.append(li);
-    if (list.children.length > 8) list.firstChild.remove();
+    const s = spent.get(name) || { count: 0, amount: 0 };
+    s.count += 1;
+    s.amount += value;
+    s.line?.remove();
+    s.line = document.createElement('li');
+    const label = document.createElement('span'), amount = document.createElement('span');
+    label.textContent = s.count > 1 ? `${name} x${s.count}` : name;
+    amount.textContent = s.amount.toFixed(2);
+    s.line.append(label, amount);
+    list.append(s.line);
+    spent.set(name, s);
     update();
   };
-  till.addEventListener('click', (e) => {
+  expenses.addEventListener('click', (e) => {
     const b = e.target.closest('button');
     if (!b) return;
-    if (b.dataset.name) print(b.dataset.name, +b.dataset.value);
-    else { items = []; list.replaceChildren(); update(); }
+    if (b.dataset.name) print(b.dataset.name, Number(b.dataset.value));
+    else { spent.clear(); list.replaceChildren(); update(); }
   });
   list.replaceChildren();
   print('Groceries', 42.1);

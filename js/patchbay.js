@@ -5,11 +5,11 @@
   if (!rack) return;
 
   const GOALS = {
-    sales: { mods: ['problem', 'ai', 'prototype'], title: 'Smart Quotation Tool', text: 'An AI-powered quoting product for equipment and machinery, from client discovery to production release.', href: 'work/quotation.html' },
+    sales: { mods: ['problem', 'process', 'ai'], title: 'Smart Quotation Tool', text: 'An AI-powered quoting product for equipment and machinery, from client discovery to production release.', href: 'work/quotation.html' },
     profit: { mods: ['process', 'data', 'measure'], title: 'Enterprise Warehouse Management Suite', text: 'A suite of eight connected products for large-scale warehouse and logistics operations.', href: 'work/warehouse.html' },
     loyalty: { mods: ['problem', 'data', 'prototype'], title: 'Automotive and spare parts', text: 'Current freelance work on stock, customers and quotes for businesses in the trade.', href: 'work/automotive.html' }
   };
-  const COLOURS = ['#ff6a1f', '#ffe14d', '#4fb3ff', '#ff6a1f'];
+  const COLOURS = ['--tangerine', '--lemon', '--sky', '--tangerine'];
   const POINTS = 16;
   const still = matchMedia('(prefers-reduced-motion: reduce)');
   const NS = 'http://www.w3.org/2000/svg';
@@ -22,12 +22,12 @@
     return n;
   };
 
-  const shadows = COLOURS.map(() => el('path', { fill: 'none', stroke: '#23102a', 'stroke-opacity': .25, 'stroke-width': 9, transform: 'translate(4 8)' }));
+  const shadows = COLOURS.map(() => el('path', { fill: 'none', style: 'stroke: var(--ink)', 'stroke-opacity': .25, 'stroke-width': 9, transform: 'translate(4 8)' }));
   const ropes = COLOURS.map((c, i) => ({
-    path: el('path', { fill: 'none', stroke: c, 'stroke-width': 8, 'stroke-linecap': 'round' }),
+    path: el('path', { fill: 'none', style: `stroke: var(${c})`, 'stroke-width': 8, 'stroke-linecap': 'round' }),
     shadow: shadows[i], pts: null, from: null, to: null, link: 0
   }));
-  const plugs = Array.from({ length: 5 }, () => el('circle', { r: 10, fill: '#23102a', stroke: '#fff', 'stroke-width': 3 }));
+  const plugs = Array.from({ length: 5 }, () => el('circle', { r: 10, style: 'fill: var(--ink)', stroke: '#fff', 'stroke-width': 3 }));
 
   let goal = 'sales', frame = 0, quiet = 0, pointer = null;
 
@@ -36,12 +36,14 @@
     return { x: b.left - r.left + b.width / 2, y: b.top - r.top + b.height / 2 };
   };
 
+  const stacked = matchMedia('(max-width: 860px)'); // one column: shorter cables, so they hang clear of the text
   const target = () => {
+    const [stretch, slack] = stacked.matches ? [1.02, 6] : [1.08, 26];
     const stops = [$(`[data-goal=${goal}] .jack`), ...GOALS[goal].mods.map((m) => $(`[data-mod=${m}] .jack`)), $('.out .jack')].map(centre);
     ropes.forEach((r, i) => {
       r.from = stops[i];
       r.to = stops[i + 1];
-      r.link = (Math.hypot(r.to.x - r.from.x, r.to.y - r.from.y) * 1.08 + 26) / (POINTS - 1);
+      r.link = (Math.hypot(r.to.x - r.from.x, r.to.y - r.from.y) * stretch + slack) / (POINTS - 1);
       r.pts ||= Array.from({ length: POINTS }, (_, k) => {
         const t = k / (POINTS - 1), x = r.from.x + (r.to.x - r.from.x) * t, y = r.from.y + (r.to.y - r.from.y) * t;
         return { x, y, px: x, py: y };
@@ -143,6 +145,7 @@
     $('.out h2').textContent = g.title;
     $('.out p').textContent = g.text;
     $('.out a').href = g.href;
+    $('#uses').textContent = `Uses: ${g.mods.map((m) => $(`[data-mod=${m}] b`).textContent).join(', ')}.`;
     target();
     run();
   };
